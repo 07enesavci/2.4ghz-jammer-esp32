@@ -1,5 +1,9 @@
 # 2.4GHz Çok Kanallı Kablosuz Karıştırıcı Projesi
 
+> ⚠️ **YASAL UYARI — ÖNCE OKUYUN**
+>
+> Bu depo yalnızca **eğitim ve araştırma** amaçlıdır. Kasıtlı RF karıştırma (jamming) yayını yapmak çoğu ülkede — Türkiye'de BTK, ABD'de FCC dahil — **yasa dışıdır** ve ağır yaptırımı vardır. Buradaki kod **gerçek donanımda çalıştırılmak için değildir**; etkin bir karıştırıcı, menzilindeki tüm kablosuz cihazları (WiFi, Bluetooth ve acil durum haberleşmesi dahil) bozar. Bu depodaki hiçbir şeyi izinsiz kullanmayın. Kendi ülkenizdeki yasalara uymak tamamen sizin sorumluluğunuzdadır; yazar hiçbir sorumluluk kabul etmez.
+
 ## Projenin Amacı ve Kapsamı
 
 Bu proje, ESP32 mikrodenetleyici ve nRF24L01+ PA+LNA alıcı-verici modülleri kullanarak 2.4GHz ISM bandında çalışan güçlü bir kablosuz karıştırıcı tasarlamayı amaçlamaktadır. Karıştırıcı, aynı banttaki WiFi, Bluetooth, BLE ve kablosuz kumanda sinyallerini hedef alarak test, araştırma ve eğitim amaçlı kullanılabilir.
